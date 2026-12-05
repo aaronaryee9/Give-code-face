@@ -16,7 +16,7 @@ In Lovable, the 0–100 validation, A*–F grade bands, and < 50 retake rule sta
 | Test Input | Python (`main.py`) Output | Web App Output |
 | :--- | :--- | :--- |
 | `92%` | `Grade:A*`<br>`You passed! ` | *(paste Lovable output for `92%`)* |
-| `50` | `Grade:D`<br>`You passed! ` | *(paste Lovable output for `50`)* |
-| `49.9` | `Grade:E`<br>`You need to retake this quiz!` | *(paste Lovable output for `49.9`)* |
-| `0` | `Grade:F`<br>`You need to retake this quiz!` | *(paste Lovable output for `0`)* |
-| `105` | `Invalid score, please enter a valid score between 0 and 100.` | *(paste Lovable output for `105`)* |
+| `50%` | `Grade:D`<br>`You passed! ` | *(paste Lovable output for `50%`)* |
+| `30%` | `Grade:E`<br>`You need to retake this quiz!` | *(paste Lovable output for `30%`)* |
+| `0%` | `Grade:F`<br>`You need to retake this quiz!` | *(paste Lovable output for `0%`)* |
+| `105%` | `Invalid score, please enter a valid score between 0 and 100.` | *(paste Lovable output for `105%`)* |
